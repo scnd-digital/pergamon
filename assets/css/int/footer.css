@@ -1,0 +1,46 @@
+.footerMenu {}
+
+.footerMenu ul {
+    column-count: 2;
+    column-gap: 2rem;
+    display: block;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#brx-footer .footerMenu ul li a {
+    font-weight: bold;
+    display: inline-block;
+    width: auto;
+    transition: all 0.3s;
+}
+
+#brx-footer .footerMenu ul li a:hover {
+    color: var(--teal)
+}
+
+.footerLeft h5 {
+    margin-bottom: 16px;
+}
+
+.footerLeft p {
+    margin-bottom: 0
+}
+
+.footerRight ul li {
+    margin-bottom: 16px;
+    margin-left: 0;
+    padding-left: 0
+}
+
+.footerRight ul li {
+    padding-left: 0
+}
+
+.footerLocation .brxe-text {
+    margin-bottom: 16px;
+    padding-left: 25px;
+    background: url(../../img/location.svg) no-repeat left 2px;
+    background-size: 16px 16px;
+}

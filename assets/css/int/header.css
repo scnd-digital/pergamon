@@ -1,0 +1,275 @@
+.HeroArea {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;
+    height: 95px;
+    z-index: -1;
+    opacity: 0;
+}
+
+#Nav {
+    display: flex;
+    padding: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-width: 100%;
+}
+
+#topBar {
+    background-color: var(--grey2);
+    padding: 4px 0;
+    transition: all 0.3s;
+}
+
+.scroll-up #topBar {}
+
+#header {
+    position: fixed;
+    left: 0;
+    z-index: 4;
+    -webkit-overflow-scrolling: touch;
+    height: auto;
+    transition: all 0.2s ease-in-out;
+    width: 100%;
+}
+
+#navBar {
+    padding: 12px 0;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.scroll-up #header,
+.scroll-down #header {
+    top: calc(-1 * var(--headerHeight));
+    background-color: rgba(15, 18, 30, 0.65);
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px, rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.scroll-up #header {}
+
+.topEdge #header,
+.notop #header {
+    top: 0;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+
+.mainNav {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.mainNav>ul {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.mainNav>ul>li {
+    margin-right: 0;
+    padding: 35px 0;
+}
+
+.mainNav ul li {
+    margin-right: 16px;
+}
+
+.mainNav ul li:last-child {
+    margin-right: 0;
+}
+
+.mainNav ul li a {
+    color: #989898;
+}
+
+.mainNav ul li a:hover {
+    color: var(--btnSec);
+}
+
+.mainNav ul li.current-menu-item a {
+    color: var(--brand2);
+}
+
+.mainNav>ul>li>a {
+    font-weight: 500;
+}
+
+.navRight {
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.cartUser {
+    margin-left: 40px;
+}
+
+ul#langChoose {
+    list-style: none;
+    display: inline-flex;
+    font-size: 13px;
+}
+
+ul#langChoose li {
+    display: inline;
+    margin-right: 8px;
+}
+
+ul#langChoose li:last-child {
+    margin-left: 0;
+}
+
+ul#langChoose a {
+    display: inline-flex;
+    text-decoration: none;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+ul#langChoose .current-lang a {
+    font-weight: 600;
+    pointer-events: none;
+}
+
+ul#langChoose a span {
+    margin-left: 0;
+}
+
+.navLeft {
+    margin-right: 30px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.navLeft .Logo img {
+    transition: all 0.3s;
+}
+
+.navLeft .Logo img:hover {
+    transform: scale(1.05);
+}
+
+.navLeft a {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.Logo {
+    margin-right: 40px;
+}
+
+.logoCircle {
+    width: 49px;
+    height: 50px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.logoCircle img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.logoTxt img {
+    object-fit: cover;
+    height: 42px;
+    width: auto;
+}
+
+main {
+    z-index: 2;
+    position: relative;
+}
+
+#mainNav-list {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#mainNav a {
+    transition: all 0.3s;
+}
+
+#mainNav a:hover {
+    color: var(--teal)
+}
+
+#mainNav .current_page_item a {
+    font-weight: bold;
+    color: var(--teal)
+}
+
+#mainNav .current_page_item a::before {
+    transform: scaleX(1);
+}
+
+#mainNav:hover .current_page_item a::before {
+    transform: scaleX(0);
+}
+
+#mainNav:hover .current_page_item a:hover:before {
+    transform: scaleX(1);
+}
+
+a.topLogin {
+    display: block;
+    width: 32px;
+    height: 23px;
+    overflow: hidden;
+
+    text-indent: -9999px;
+    position: relative;
+    z-index: 2;
+}
+
+a.topLogin span:before {
+    content: '';
+    display: block;
+    position: absolute;
+    left: -6px;
+    top: 7px;
+    width: 30px;
+    height: 9px;
+    background: url(../../img/loginArrow.svg) no-repeat center center;
+    background-size: contain;
+    transition: all 0.3s;
+    z-index: 1;
+}
+
+a.topLogin:after {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../../img/loginDoor.png) center right no-repeat;
+    background-size: auto 100%;
+    z-index: 2;
+}
+
+a.topLogin:hover span:before {
+    transform: translateX(12px);
+}
+
+.navRight ul {
+    flex-direction: row;
+    align-items: center;
+}

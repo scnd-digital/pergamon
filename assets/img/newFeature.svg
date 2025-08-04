@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_959_5914)">
+<ellipse cx="16.0392" cy="16.4993" rx="13.866" ry="7.98343" transform="rotate(-90 16.0392 16.4993)" stroke="white" stroke-width="1.26054"/>
+<ellipse cx="16.0393" cy="16.5004" rx="13.866" ry="7.98343" transform="rotate(-30 16.0393 16.5004)" stroke="white" stroke-width="1.26054"/>
+<ellipse cx="13.866" cy="7.98343" rx="13.866" ry="7.98343" transform="matrix(-0.866025 -0.5 -0.5 0.866025 32.0393 16.5195)" stroke="white" stroke-width="1.26054"/>
+<circle cx="28.2244" cy="22.8018" r="1.68072" fill="#1D1D1D" stroke="white" stroke-width="1.26054"/>
+<circle cx="3.85394" cy="22.8018" r="1.68072" fill="#1D1D1D" stroke="white" stroke-width="1.26054"/>
+<circle cx="28.2244" cy="10.1963" r="1.68072" fill="#1D1D1D" stroke="white" stroke-width="1.26054"/>
+<circle cx="3.85394" cy="10.1963" r="1.68072" fill="#1D1D1D" stroke="white" stroke-width="1.26054"/>
+</g>
+<defs>
+<clipPath id="clip0_959_5914">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

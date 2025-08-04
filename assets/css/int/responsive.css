@@ -1,0 +1,144 @@
+body,
+html {
+    overflow-x: hidden;
+}
+
+@media only screen and (max-width: 1056px) {
+    .navRight .btnSales {
+        display: none
+    }
+}
+
+@media only screen and (max-width: 960px) {
+    .elSingleTestimonial h3 {
+        padding: 0
+    }
+
+    .testiLeft {
+        width: 100%;
+    }
+
+    .elSingleTestimonial .brxe-container {
+        align-items: center;
+        flex-direction: column !important;
+    }
+
+    .elSingleTestimonial h3:before {
+        top: -60px
+    }
+
+    .elSingleTestimonial h3:after {
+        bottom: -60px
+    }
+
+    .testiRight {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 85px;
+    }
+
+}
+
+@media only screen and (max-width: 767px) {
+    .swiperNumbers {
+        max-width: calc(100% - 120px);
+    }
+
+    .swiperNumbers .swiper-wrapper {
+        display: grid !important;
+    }
+
+    .rowGut30 {
+        margin-left: 0;
+        margin-right: 0
+    }
+
+    .rowGut30>div {
+        padding: 0
+    }
+
+    .imgStandards.brxe-image {
+        width: 99px;
+        height: 64px;
+    }
+
+    #brx-footer .brxe-container {
+        width: 100% !important;
+    }
+
+    .rowHow {
+        margin-bottom: 48px
+    }
+
+    .padVM {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .padV80-40 {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    #footerCopyright {
+        flex-direction: column;
+    }
+
+    #footerCopyright .text-right {
+        text-align: left;
+    }
+
+    .toTopWrapper {
+        bottom: 25px
+    }
+
+    .flexColumnMob {
+        margin-left: 0;
+        margin-right: 0
+    }
+
+    .flexColumnMob>div {
+        padding-left: 0;
+        padding-right: 0
+    }
+
+    .rowGut60:nth-child(even)>.col-sm-6+.col-sm-6 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .rowGut60:nth-child(even)>.col-sm-6 {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .rowGut60>.col-sm-6+.col-sm-6 {
+        padding-left: 0;
+        padding-right: 0px;
+    }
+}
+
+
+@media only screen and (max-width: 1120px) {
+    .rowHow .boxedGrey {
+        overflow: hidden;
+        width: 100%;
+        padding-bottom: 60%
+    }
+
+    lottie-player {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .rowHow .brxe-code {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+}

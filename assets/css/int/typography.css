@@ -1,0 +1,278 @@
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('../../fonts/NotoSans-Medium.woff2') format('woff2'),
+        url('../../fonts/NotoSans-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('../../fonts/NotoSans-Regular.woff2') format('woff2'),
+        url('../../fonts/NotoSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Sans';
+    src: url('../../fonts/NotoSans-Bold.woff2') format('woff2'),
+        url('../../fonts/NotoSans-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+.weightMedium {
+    font-weight: 500;
+}
+
+.weightBold {
+    font-weight: bold;
+}
+
+.largeHeading h1,
+.largeHeading h2,
+.largeHeading h3,
+.largeHeading h4 {
+    font-size: 54px;
+    line-height: 62px;
+}
+
+.thinHeading h1,
+.thinHeading h2,
+.thinHeading h3,
+.thinHeading h4,
+.thinHeading h5,
+.thinHeading h6,
+h1.thinHeading,
+h2.thinHeading,
+h3.thinHeading,
+h4.thinHeading,
+h5.thinHeading,
+h6.thinHeading {
+    font-weight: 400;
+}
+
+.readTxt {
+    width: 964px;
+    max-width: 100%;
+}
+
+.readTxtSmall {
+    width: 786px;
+    max-width: 100%;
+}
+
+.readTxtWide {
+    width: 1128px;
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: bold;
+}
+
+
+h4,
+h5,
+h6 {
+    font-family: var(--font);
+    margin: 0;
+    font-weight: bold;
+}
+
+.txtH1,
+h1,
+.h1 h2,
+.h1 h3,
+.h1 h4,
+.h1 h5,
+.h1 h6 {
+    font-size: 54px;
+    line-height: 62px;
+}
+
+.txtH2,
+h2,
+.h2 h1,
+.h2 h2,
+.h2 h3,
+.h2 h5,
+.h2 h6 {
+    font-size: 44px;
+    line-height: 50px;
+}
+
+.txtH3,
+h3,
+.h3 h1,
+.h3 h2,
+.h3 h3,
+.h3 h5,
+.h3 h6 {
+    font-size: 28px;
+    line-height: 38px;
+}
+
+.txtH4,
+h4,
+.h4 h1,
+.h4 h2,
+.h4 h3,
+.h4 h5,
+.h4 h6 {
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: bold;
+}
+
+.txtH4Reg {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.txtH5Reg {
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.txtH5,
+h5,
+.h5 h1,
+.h5 h2,
+.h5 h3,
+.h5 h4,
+.h5 h6 {
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: bold;
+}
+
+.txtH6,
+h6,
+.h6 h1,
+.h6 h2,
+.h6 h3,
+.h6 h4,
+.h6 h5 {
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: bold;
+}
+
+.regTxt {
+    font-weight: 400;
+    font-family: var(--font);
+}
+
+.hBot0 h1,
+.hBot0 h2,
+.hBot0 h3,
+.hBot0 h4,
+.hBot0 h5,
+.hBot0 h6 {
+    margin-bottom: 0
+}
+
+.txtLarge {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.txtMedium {
+    font-size: 19px;
+    line-height: 28px;
+}
+
+.p2 {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+@media screen and (max-width: 767px) {
+
+    .txtH1,
+    h1,
+    .h1 h2,
+    .h1 h3,
+    .h1 h4,
+    .h1 h5,
+    .h1 h6 {
+        font-size: 34px;
+        line-height: 40px;
+    }
+
+    .largeHeading h1,
+    .largeHeading h2,
+    .largeHeading h3,
+    .largeHeading h4 {
+        font-size: 34px;
+        line-height: 40px;
+    }
+
+    .txtH2,
+    h2,
+    .h2 h1,
+    .h2 h2,
+    .h2 h3,
+    .h2 h5,
+    .h2 h6 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .txtH3,
+    h3,
+    .h3 h1,
+    .h3 h2,
+    .h3 h3,
+    .h3 h5,
+    .h3 h6 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .txtH4,
+    h4,
+    .h4 h1,
+    .h4 h2,
+    .h4 h3,
+    .h4 h5,
+    .h4 h6 {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .txtH5,
+    h5,
+    .h5 h1,
+    .h5 h2,
+    .h5 h3,
+    .h5 h4,
+    .h5 h6 {
+        font-size: 16px;
+        line-height: 22px;
+    }
+
+    .txtH6,
+    h6,
+    .h6 h1,
+    .h6 h2,
+    .h6 h3,
+    .h6 h4,
+    .h6 h5 {
+        font-size: 16px;
+        line-height: 22px;
+    }
+}
+
+
+.fontMed {
+    font-size: 19px;
+    line-height: 28px;
+}
